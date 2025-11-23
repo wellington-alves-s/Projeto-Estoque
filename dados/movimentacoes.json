@@ -1,0 +1,32 @@
+[
+    {
+        "data": "06/11/2025 00:56",
+        "tipo": "Exclusão de Produto",
+        "codigo": "245",
+        "quantidade": 3
+    },
+    {
+        "data": "06/11/2025 00:57",
+        "tipo": "Entrada (Cadastro)",
+        "codigo": "FONE JBL TUNE670NC",
+        "quantidade": 10
+    },
+    {
+        "data": "06/11/2025 00:58",
+        "tipo": "Exclusão de Produto",
+        "codigo": "FONE JBL TUNE670NC",
+        "quantidade": 10
+    },
+    {
+        "data": "06/11/2025 00:58",
+        "tipo": "Entrada (Cadastro)",
+        "codigo": "245",
+        "quantidade": 15
+    },
+    {
+        "data": "06/11/2025 01:15",
+        "tipo": "Entrada",
+        "codigo": "245",
+        "quantidade": 50
+    }
+]
